@@ -26,7 +26,7 @@ export default defineConfig({
 
     locales: {
         root: {
-            title: "AI吟美",
+            title: "AI吟美-使用说明文档",
             label: '中文',
             lang: 'zh-CN',
             link: '/',
@@ -74,7 +74,7 @@ export default defineConfig({
             }
         },
         en: {
-            title: "AI YinMei",
+            title: "AI YinMei-Using Document",
             label: 'English',
             lang: 'en-US', // 可选，将作为 `lang` 属性添加到 `html` 标签中
             link: '/en/', // 默认 /fr/ -- 显示在导航栏翻译菜单上，可以是外部的
@@ -121,7 +121,7 @@ export default defineConfig({
             }
         },
         jp: {
-            title: "AI吟美",
+            title: "AI吟美-取扱説明書",
             label: '日語',
             lang: 'ja', // 可选，将作为 `lang` 属性添加到 `html` 标签中
             link: '/jp/', // 默认 /fr/ -- 显示在导航栏翻译菜单上，可以是外部的
