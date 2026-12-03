@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: "AI YinMei"
+  name: "AI YinMei-Using the document"
   text: "One stop AI interactive platform"
   tagline: Universal artificial intelligence:<br>  Aggregate live streaming, QQ bots, table pets, and large model tools. <br>  Lightweight AI, ready to use out of the box. <br>Multi functional anime AI robot
   image:
