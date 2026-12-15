@@ -8,7 +8,7 @@
   max-width: none !important;   /* 解掉 img 自身的 max-width:100% */
 }
 .VPHero .name::after {
-  content: " v3.0.1-Pre";
+  content: " v3.0.0";
   font-size: 0.3em;
   color: var(--vp-c-text-2);
   vertical-align: super;
