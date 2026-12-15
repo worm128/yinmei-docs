@@ -5,7 +5,7 @@
 - **直播间：** [点击进入](http://live.bilibili.com/3033646)
 - **技术Q群：** 27831318
 - **粉丝福利群：** 264534845
-- **版本：** 3.0.0-Pre
+- **版本：** 3.0.0
 - **视频演示：** [点击观看](https://www.bilibili.com/video/BV17mfZBkEMR)
 - **开源地址：** [进入项目](https://github.com/worm128/AI-YinMei)
 

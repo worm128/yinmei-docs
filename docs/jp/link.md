@@ -5,7 +5,7 @@
 - **配信ルーム：** [クリックして移動](http://live.bilibili.com/3033646)
 - **技術QQグループ：** 27831318
 - **ファン特典グループ：** 264534845
-- **バージョン：** 3.0.0-Pre
+- **バージョン：** 3.0.0
 - **動画デモ：** [視聴する](https://www.bilibili.com/video/BV17mfZBkEMR)
 - **オープンソース：** [プロジェクトへ](https://github.com/worm128/AI-YinMei)
 

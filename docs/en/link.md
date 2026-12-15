@@ -5,7 +5,7 @@
 - **Live Stream：**  [Click to enter](http://live.bilibili.com/3033646)
 - **Technical QQ Group：** 27831318
 - **Fan Group：** 264534845
-- **Version：** 3.0.0-Pre
+- **Version：** 3.0.0
 - **Open Source：**  [Click to enter](https://github.com/worm128/AI-YinMei)
 
 ## Download the software 
