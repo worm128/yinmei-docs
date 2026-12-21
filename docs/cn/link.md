@@ -37,7 +37,7 @@
 吟美核心，路径：人工智能->吟美核心，选择一个版本核心下载，一般是最新版本  
 ![down-yinmei.png](../images/down-yinmei.png)  
 进入目录下载AI-YinMei-v3.0.0.zip  
-![down-yinmei.png](../images/down-yinmei2.png)  
+![down-yinmei.png](../images/down-yinmei3.png)  
 各个吟美模块划分细节    
 ![down-yinmei.png](../images/吟美模块划分.png)  
 
