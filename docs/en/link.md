@@ -9,7 +9,7 @@
 - **Open Source：**  [Click to enter](https://github.com/worm128/AI-YinMei)
 
 ## Download the software 
-[Docker](https://hub.docker.com/r/worm128/yinmei-core) | [Windows](https://pan.baidu.com/s/11kIws0H0YITmwVucqoCWrA?pwd=6e74) | [Linux](https://pan.baidu.com/s/11kIws0H0YITmwVucqoCWrA?pwd=6e74)
+[Docker](https://hub.docker.com/r/worm128/yinmei-core) | [Windows](https://pan.baidu.com/s/1_U5HUJtWyxx7EtEWq9bHfw?pwd=k8gc) | [Linux](https://pan.baidu.com/s/1_U5HUJtWyxx7EtEWq9bHfw?pwd=k8gc)
 
 
 ## Project Download

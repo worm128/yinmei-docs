@@ -10,7 +10,7 @@
 - **オープンソース：** [プロジェクトへ](https://github.com/worm128/AI-YinMei)
 
 ## ソフトウェアのダウンロード
-[Docker版](https://hub.docker.com/r/worm128/yinmei-core) | [Windows版](https://pan.baidu.com/s/11kIws0H0YITmwVucqoCWrA?pwd=6e74) | [Linux版](https://pan.baidu.com/s/11kIws0H0YITmwVucqoCWrA?pwd=6e74)
+[Docker版](https://hub.docker.com/r/worm128/yinmei-core) | [Windows版](https://pan.baidu.com/s/1_U5HUJtWyxx7EtEWq9bHfw?pwd=k8gc) | [Linux版](https://pan.baidu.com/s/1_U5HUJtWyxx7EtEWq9bHfw?pwd=k8gc)
 
 ## プロジェクトのダウンロード
 - **吟美統合パッケージのダウンロード先：**  
