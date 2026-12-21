@@ -1,5 +1,19 @@
 import {defineConfig} from 'vitepress'
 
+// 语言切换链接解析：默认实现按当前语言 link 前缀裁剪页面路径，
+// 但根目录首页 index.md 不在 /cn/ 下，会被错误裁成 /en/ex.html。
+// 这里对根首页直接跳到目标语言首页，其余页面映射到对应语言的同名页面。
+function resolveI18nLink({site, localeIndex}: any, route: any, targetLocale: string) {
+    const locales = site.value.locales
+    const targetLink = locales[targetLocale]?.link || (targetLocale === 'root' ? '/' : `/${targetLocale}/`)
+    const currentLink = locales[localeIndex.value]?.link || (localeIndex.value === 'root' ? '/' : `/${localeIndex.value}/`)
+    if (route.data.relativePath === 'index.md') return targetLink + route.query + route.hash
+    const pagePath = route.data.relativePath.slice(currentLink.length - 1)
+    let path = pagePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '.html')
+    if (!path.startsWith('/')) path = '/' + path
+    return targetLink.replace(/\/$/, '') + path + route.query + route.hash
+}
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
     head: [
@@ -29,13 +43,14 @@ export default defineConfig({
             title: "AI吟美-使用说明文档",
             label: '中文',
             lang: 'zh-CN',
-            link: '/',
+            link: '/cn/',
             description: 'AI吟美|AI情感|AI情绪|AI长期记忆|AI短期记忆|AI扩散思维|AI人工智能|AI意图分析|RAG|KAG|AI鉴黄NSFW|OBS直播|AI表情|Vtube Studio|AI桌宠|AI唱歌|AI绘画|语音合成|语音对话|funasr|VAD活检|声纹识别|语音识别|AI搜索|AI QBot|AI机器人|积分系统|AI抽奖系统|Live2D皮肤',
             themeConfig: {
                 // https://vitepress.dev/reference/default-theme-config
+                i18nRouting: resolveI18nLink,
                 logo: "https://www.yinmei.vip/ymlogo.png",
                 nav: [
-                    {text: '首页', link: '/'},
+                    {text: '首页', link: '/cn/'},
                     {text: '快速开始', link: '/cn/README'},
                     {text: '官网', link: 'https://www.yinmei.vip/'},
                     {text: '演示', link: 'http://demo.yinmei.vip/'}
@@ -80,6 +95,7 @@ export default defineConfig({
             link: '/en/', // 默认 /fr/ -- 显示在导航栏翻译菜单上，可以是外部的
             description: 'AI Yinmei | AI Emotion | AI Emotion | AI Long Term Memory | AI Short Term Memory | AI Diffusion Thinking | AI Artificial Intelligence | AI Intent Analysis | RAG | KAG | AI Yellow Recognition NSFW | OBS Live Streaming | AI Emotions | Vtube Studio | AI Table Pet | AI Singing | AI Painting | Speech Synthesis | Speech Dialogue | Funasr | VAD Biopsy | Voiceprint Recognition | Speech Recognition | AI Search | AI QBot | AI Robot | Integral System | AI Lottery System | Live2D Skin',
             themeConfig: {
+                i18nRouting: resolveI18nLink,
                 logo: "https://www.yinmei.vip/ymlogo.png",
                 nav: [
                     {text: 'Home', link: '/en/'},
@@ -127,6 +143,7 @@ export default defineConfig({
             link: '/jp/', // 默认 /fr/ -- 显示在导航栏翻译菜单上，可以是外部的
             description: 'AI吟美|AI感情|AI情緒|AI長期記憶|AI短期記憶|AI拡散的思考|AI人工知能|AI意図分析|RAG|KAG|AIによるNSFW（不適切コンテンツ）検知|OBSライブ配信|AI表情|Vtube Studio|AIデスクトップペット|AI歌唱|AI作画|音声合成|音声対話|funasr|VAD（音声区間検出）|声紋認識|音声認識|AI検索|AI QBot|AIロボット|ポイントシステム|AI抽選システム|Live2Dスキン',
             themeConfig: {
+                i18nRouting: resolveI18nLink,
                 logo: "https://www.yinmei.vip/ymlogo.png",
                 nav: [
                     {text: 'ホーム', link: '/jp/'},
