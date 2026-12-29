@@ -17,7 +17,7 @@ hero:
       link: /cn/README.html
     - theme: brand
       text: 极速下载
-      link: https://file.yinmei.vip/AI-YinMei-v3.0.5-Windows-x64-Setup.202612282220.exe?e=1830003905&token=wpcdkOVctYbTAJJtsjZRQu8rnhtB-zKJ45Yw90Hn:GhXLqHFnwvY6d3GfXINhT2uq3Bk=
+      link: https://file.yinmei.vip/AI-YinMei-v3.0.5-Windows-x64-Setup.202612291616.exe?e=1830068310&token=wpcdkOVctYbTAJJtsjZRQu8rnhtB-zKJ45Yw90Hn:raaSxYNKms4yQDQjaBA-UpvQCfo=
 
 features:
   - title: 聚合直播系统
