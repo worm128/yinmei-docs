@@ -17,7 +17,7 @@ hero:
       link: /en/README.html
     - theme: brand
       text: Download
-      link: https://file.yinmei.vip/AI-YinMei-v3.0.5-Windows-x64-Setup.202612291825.exe?e=1830075956&token=wpcdkOVctYbTAJJtsjZRQu8rnhtB-zKJ45Yw90Hn:HQh5Cts5aQ_JyZqosQ6vUL1t9nY=
+      link: https://file.yinmei.vip/AI-YinMei-v3.0.5-Windows-x64-Setup.202612301945.exe?e=1830167114&token=wpcdkOVctYbTAJJtsjZRQu8rnhtB-zKJ45Yw90Hn:BKL1S0V9R-8r2ne33aK1jJYRaeM=
 
 features:
   - title: Aggregated Live Streaming
