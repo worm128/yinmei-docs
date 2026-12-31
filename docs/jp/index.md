@@ -17,7 +17,7 @@ hero:
       link: /jp/README.html
     - theme: brand
       text: 高速ダウンロード
-      link: https://file.yinmei.vip/AI-YinMei-v3.0.5-Windows-x64-Setup.202612302018.exe?e=1830169140&token=wpcdkOVctYbTAJJtsjZRQu8rnhtB-zKJ45Yw90Hn:R1qPPv-HdzKeUJSVAcLB1zd3bEs=
+      link: https://file.yinmei.vip/AI-YinMei-v3.0.5-Windows-x64-Setup.202612312230.exe?e=1830264755&token=wpcdkOVctYbTAJJtsjZRQu8rnhtB-zKJ45Yw90Hn:LMOoMHX2PNkJb0U8Em3_oQ0tBKk=
 
 features:
   - title: ライブコメント集約システム
